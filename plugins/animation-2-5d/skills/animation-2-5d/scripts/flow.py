@@ -190,7 +190,7 @@ def tampil(d):
     if S:
         print('Baca sampai habis sebelum mulai:'); [print(f'  {S/"references"/(b+".md")}') for b in B]
         if G: print('Buka gambarnya dan lihat sendiri:'); [print(f'  {S/"assets/reference-images"/g}') for g in G]
-    else: print('! Folder skill tidak ketemu. Pasang dulu dari https://github.com/WannBot/kisalora-animation, karena acuannya di sana: '+', '.join(B))
+    else: print('! Folder skill tidak ketemu. Pasang dulu dari https://github.com/WannBot/wan-animation, karena acuannya di sana: '+', '.join(B))
     print('Kerjakan:'); [print(f'  {i}. {x}') for i,x in enumerate(L,1)]
     if k=='animasi':
         s=data('film.json')['shot']

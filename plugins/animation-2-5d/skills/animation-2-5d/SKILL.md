@@ -64,7 +64,7 @@ python3 tools/flow.py lanjut
 Kepala dan bajunya digambar sendiri; yang diambil dari pustaka ditolak. Buka lembarnya, cocokkan dengan permintaannya, kirim, lalu **tunggu persetujuan**.
 
 ## Tahap 2. Naskah dan suara
-Baca `references/script-voice.md` (kalau skill `naskah-kisalora` terpasang, tulis naskahnya dengan skill itu). Beri dua versi naskah yang siap disalin, perkiraan detiknya, mana yang kamu sarankan, dan setelan suaranya. Setelah satu dipilih, beri petunjuk membuat suaranya (ada di berkas yang sama), lalu berhenti sampai berkas suaranya datang.
+Baca `references/script-voice.md` (kalau skill `naskah-wan-animation` terpasang, tulis naskahnya dengan skill itu). Beri dua versi naskah yang siap disalin, perkiraan detiknya, mana yang kamu sarankan, dan setelan suaranya. Setelah satu dipilih, beri petunjuk membuat suaranya (ada di berkas yang sama), lalu berhenti sampai berkas suaranya datang.
 
 ## Tahap 3. Waktu
 ```bash
@@ -148,7 +148,7 @@ Kalau chatnya sudah panjang atau pengguna mau melanjutkan di tempat lain: `pytho
 - Musik dan efek 50% dari VO (-6 dB), tanpa ducking. Selalu lewat `mix.py`.
 - Cerita, tokoh, dan susunan shot harus asli. Video orang lain boleh jadi bahan belajar rasa dan tempo, tidak ditiru shot demi shot.
 - Tidak ada orang nyata yang masih hidup sebagai tokoh, merek, logo, atau karakter milik orang lain.
-- Tokoh utama dibuat baru untuk tiap channel dari permintaan pemiliknya. Tokoh Kisalora di pustaka dan `assets/characters/` hanya contoh.
+- Tokoh utama dibuat baru untuk tiap channel dari permintaan pemiliknya. Tokoh Wan Animation di pustaka dan `assets/characters/` hanya contoh.
 - Tidak ada kekerasan vulgar, hinaan SARA, atau yang tidak pantas untuk anak.
 
 ## Peta
@@ -163,4 +163,4 @@ Kalau chatnya sudah panjang atau pengguna mau melanjutkan di tempat lain: `pytho
 | `assets/tests/` | `test-qc.py` setiap habis mengubah mesin, pustaka tokoh, atau pemeriksa mutunya. `test-flow.py` setiap habis mengubah pengatur alur |
 | `scripts/` | semua alat (disalin ke `tools/` di proyek) |
 
-Lisensi skill dan bahan pihak ketiga ada di `LICENSES.md`. Videonya bebas dipakai, termasuk komersial; skill-nya milik Kisalora dan tidak boleh diperjualbelikan.
+Lisensi skill dan bahan pihak ketiga ada di `LICENSES.md`. Videonya bebas dipakai, termasuk komersial; skill-nya milik Wan Animation dan tidak boleh diperjualbelikan.

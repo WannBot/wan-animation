@@ -1,4 +1,4 @@
-# Kisalora Animation 2.5D
+# Wan Animation 2.5D
 
 Plugin skill AI untuk membuat animasi kartun pendek format vertikal: tokoh 2D bergaris tebal di dunia 3D. Kamu membawa ide dan suaranya, AI menulis naskah lalu mengerjakan animasinya sampai siap diunggah ke Shorts, Reels, atau TikTok.
 
@@ -13,7 +13,7 @@ Film contoh "Galian", 57 detik: [video](examples/sample-result.mp4) · [storyboa
 **Claude di web atau desktop.** Buka [claude.ai/plugins](https://claude.ai/plugins), pilih **Add › Add marketplace**, tempel link di bawah, lalu tambahkan **animasi-2-5d**.
 
 ```
-https://github.com/WannBot/kisalora-animation
+https://github.com/WannBot/wan-animation
 ```
 
 Kalau Claude bilang tidak bisa menjalankan kode, nyalakan **Code execution and file creation** di Settings › Capabilities.
@@ -21,20 +21,20 @@ Kalau Claude bilang tidak bisa menjalankan kode, nyalakan **Code execution and f
 **Claude Code.**
 
 ```
-/plugin install animasi-2-5d --marketplace WannBot/kisalora-animation
+/plugin install animasi-2-5d --marketplace WannBot/wan-animation
 ```
 
 **Codex, Gemini CLI, Antigravity, OpenCode.** Tempel ini di chat, AI-nya yang mengambil dan menyiapkan sendiri:
 
 ```
-Clone https://github.com/WannBot/kisalora-animation, baca AGENTS.md di dalamnya, lalu bantu aku membuat short animasi 2.5D.
+Clone https://github.com/WannBot/wan-animation, baca AGENTS.md di dalamnya, lalu bantu aku membuat short animasi 2.5D.
 ```
 
 Kalau sering dipakai, pasang sekali supaya tidak perlu menempel link lagi. Butuh [Git](https://git-scm.com) dan [Python](https://www.python.org). Jalankan di Terminal, lalu buka ulang aplikasinya:
 
 ```
-git clone https://github.com/WannBot/kisalora-animation
-cd kisalora-animation
+git clone https://github.com/WannBot/wan-animation
+cd wan-animation
 python3 install.py
 ```
 
@@ -119,16 +119,16 @@ Shot dengan lantai basah atau lampu malam seperti di atas butuh waktu render kir
 
 ## Memperbarui
 
-Di web atau desktop, buka marketplace `kisalora` di halaman Plugins dan pilih **Check for updates**. Di Claude Code, jalankan `/plugin marketplace update kisalora`. Di AI lain, buka folder `kisalora-animation`, lalu jalankan `git pull` dan `python3 install.py`.
+Di web atau desktop, buka marketplace `wan-animation` di halaman Plugins dan pilih **Check for updates**. Di Claude Code, jalankan `/plugin marketplace update wan-animation`. Di AI lain, buka folder `wan-animation`, lalu jalankan `git pull` dan `python3 install.py`.
 
 Versi baru dipakai mulai chat berikutnya. Film yang sudah telanjur dibuat tetap memakai versi lamanya.
 
 ## Lisensi
 
-Videonya milikmu. Boleh dipakai untuk apa saja, termasuk iklan, pesanan klien, dan konten yang dimonetisasi, tanpa royalti dan tanpa wajib menyebut Kisalora.
+Videonya milikmu. Boleh dipakai untuk apa saja, termasuk iklan, pesanan klien, dan konten yang dimonetisasi, tanpa royalti dan tanpa wajib menyebut Wan Animation.
 
-Skill-nya tetap milik Kisalora. Boleh dipakai gratis dan diubah untuk filmmu sendiri, tetapi **tidak boleh diperjualbelikan**, termasuk versi ubahannya atau sebagai bagian dari kelas, paket, dan layanan berbayar. Kalau mau membagikannya, kirim saja link repo ini.
+Skill-nya tetap milik Wan Animation. Boleh dipakai gratis dan diubah untuk filmmu sendiri, tetapi **tidak boleh diperjualbelikan**, termasuk versi ubahannya atau sebagai bagian dari kelas, paket, dan layanan berbayar. Kalau mau membagikannya, kirim saja link repo ini.
 
-Tokoh dan film contoh di sini milik channel Kisalora, jadi buat tokoh utamamu sendiri. Aturan lengkapnya ada di [LICENSE](LICENSE), dan lisensi mesin 3D serta hurufnya di [LICENSES.txt](LICENSES.txt).
+Tokoh dan film contoh di sini milik channel Wan Animation, jadi buat tokoh utamamu sendiri. Aturan lengkapnya ada di [LICENSE](LICENSE), dan lisensi mesin 3D serta hurufnya di [LICENSES.txt](LICENSES.txt).
 
 Asisten AI yang membaca repo ini: clone dulu seluruh repo, jangan hanya membaca halaman ini, lalu ikuti [AGENTS.md](AGENTS.md).

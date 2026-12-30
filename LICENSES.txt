@@ -6,7 +6,7 @@ Berlisensi terbuka, boleh dipakai untuk video komersial. Teks lisensi di bawah h
   Lilita One                    subtitle, judul, tulisan bunyi    SIL OFL 1.1     Google Fonts
   Fredoka                       balon ucapan, storyboard          SIL OFL 1.1     Google Fonts
 
-Dibuat sendiri dengan kode untuk film-film Kisalora: tekstur, lokasi, properti, tokoh lain, musik, dan efek suara. Bagian ini mengikuti berkas LICENSE.
+Dibuat sendiri dengan kode untuk film-film Wan Animation: tekstur, lokasi, properti, tokoh lain, musik, dan efek suara. Bagian ini mengikuti berkas LICENSE.
 
 Suara narator di film contoh dibuat dengan ElevenLabs lewat akun pembuat filmnya. Untuk filmmu sendiri, buat suaranya dari akunmu.
 

@@ -1,6 +1,6 @@
 # Lisensi skill
 
-Hak cipta (c) 2026 Kisalora. Video yang dibuat dengan skill ini boleh dipakai untuk apa saja, termasuk komersial, tanpa royalti dan tanpa tanda. Skill-nya tetap milik Kisalora: tidak boleh diperjualbelikan, asli maupun hasil ubahan, dan tidak boleh dibagikan ulang tanpa izin tertulis. Teks lengkap: https://github.com/WannBot/kisalora-animation/blob/main/LICENSE
+Hak cipta (c) 2026 Wan Animation. Video yang dibuat dengan skill ini boleh dipakai untuk apa saja, termasuk komersial, tanpa royalti dan tanpa tanda. Skill-nya tetap milik Wan Animation: tidak boleh diperjualbelikan, asli maupun hasil ubahan, dan tidak boleh dibagikan ulang tanpa izin tertulis. Teks lengkap: https://github.com/WannBot/wan-animation/blob/main/LICENSE
 
 # Lisensi bahan pihak ketiga
 
@@ -11,7 +11,7 @@ Hak cipta (c) 2026 Kisalora. Video yang dibuat dengan skill ini boleh dipakai un
 | `assets/web/LilitaOne_400Regular.ttf` (Lilita One) | subtitle, judul, tulisan bunyi | Google Fonts | SIL Open Font License 1.1 |
 | `assets/web/Fredoka_600SemiBold.ttf` (Fredoka) | balon ucapan, lembar storyboard | Google Fonts | SIL Open Font License 1.1 |
 
-Tekstur, dunia, tokoh lain, musik, dan efek suara dibuat sendiri dengan kode untuk film-film Kisalora. Semua lisensi di atas mengizinkan pemakaian untuk video komersial; teks lisensinya harus tetap ikut kalau berkasnya dibagikan.
+Tekstur, dunia, tokoh lain, musik, dan efek suara dibuat sendiri dengan kode untuk film-film Wan Animation. Semua lisensi di atas mengizinkan pemakaian untuk video komersial; teks lisensinya harus tetap ikut kalau berkasnya dibagikan.
 
 ## three.js
 
